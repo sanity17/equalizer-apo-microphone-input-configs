@@ -1,0 +1,4 @@
+# Preamp: 13.9 dB
+# VSTPlugin: Library basiQ.dll ChunkData "UEtTQlEAAgBDcnlzdGFsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJqZWT8fhSs/9iicPjMzEz8="
+# VSTPlugin: Library ReverbSolo.dll ChunkData "Tk9DQUxTVlIDAAEAAgAAAAIAAACF65E/AQAAAMatmME+R0MJSq8EhwA="
+# VSTPlugin: Library Wider.dll ChunkData "/cs/Pg=="

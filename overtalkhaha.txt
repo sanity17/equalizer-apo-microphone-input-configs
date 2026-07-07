@@ -1,0 +1,7 @@
+Device: Microphone HyperX QuadCast S {d021db5e-9057-4d1d-85db-21a068d3d86d}
+# Preamp: 30 dB
+VSTPlugin: Library basiQ.dll ChunkData "UEtTQlEAAgBOaWNlIFZvY2FsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKRwHT/D9ag+rkcBPwAAgD8="
+# Filter: ON HS Fc 2208.16 Hz Gain 3.8 dB
+# Filter: ON LSC Fc 179.9 Hz Gain -20 dB Q 0.8971
+VSTPlugin: Library Wider.dll ChunkData "oQ7qPQAAgL8AAIA/AAAAAA=="
+# VSTPlugin: Library QuickHaas.dll ChunkData "VkMyIUQAAAA8UGx1Z2luU2V0dGluZ3MgaGRlbGF5Zj0iMC4wMDAyOTk5OTc2Mjc3MzUxMzc5Mzk0NSIgc3RlcmVvVHlwZT0iMCIvPgA="
